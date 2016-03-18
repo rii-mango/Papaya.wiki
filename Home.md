@@ -18,11 +18,11 @@ Learn how to build a custom version of Papaya.
 ###[How To Use Atlases](https://github.com/rii-mango/Papaya/wiki/How-To-Use-Atlases)
 Learn how to use Atlases.
 
-###[Requirements](https://github.com/rii-mango/Papaya/wiki/Requirements)
-The minimum browser versions that Papaya supports.
-
 ###[Screenshots](https://github.com/rii-mango/Papaya/wiki/Screenshots]
 Some example screenshots of what Papaya can do.
 
-###Supported Formats
+###[Supported Formats](https://github.com/rii-mango/Papaya/wiki/Supported-Formats)
 A list of image and surface file types that Papaya can read.
+
+###[Requirements](https://github.com/rii-mango/Papaya/wiki/Requirements)
+The minimum browser versions that Papaya supports.
