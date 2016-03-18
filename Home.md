@@ -1,5 +1,5 @@
 ###[Usage](https://github.com/rii-mango/Papaya/wiki/Usage)
-Learn how to usage Papaya on a webpage.
+Learn how to use Papaya on a webpage.
 
 ###[Configuration](https://github.com/rii-mango/Papaya/wiki/Configuration)
 Learn how to configure Papaya to load images or specify other options.
