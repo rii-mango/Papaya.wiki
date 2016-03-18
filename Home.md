@@ -15,13 +15,13 @@ A list of user interface features.
 ###[How To Build Papaya](https://github.com/rii-mango/Papaya/wiki/How-To-Build-Papaya)
 Learn how to build a custom version of Papaya.
 
-###How To Use Atlases
+###[How To Use Atlases](https://github.com/rii-mango/Papaya/wiki/How-To-Use-Atlases)
 Learn how to use Atlases.
 
-###Requirements
+###[Requirements](https://github.com/rii-mango/Papaya/wiki/Requirements)
 The minimum browser versions that Papaya supports.
 
-###Screenshots
+###[Screenshots](https://github.com/rii-mango/Papaya/wiki/Screenshots]
 Some example screenshots of what Papaya can do.
 
 ###Supported Formats
