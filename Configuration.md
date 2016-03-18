@@ -48,7 +48,7 @@ params["files"] = [myFile];
 ```
 
 ###Image Options
-Certain options can be applied to image instances.  To specify an image, create a parameter of its name, without any path information and pass in a JavaScript object containing the options.
+Certain options can be applied to image instances.  To specify an image, create a parameter of its name (without any path information) and pass in a JavaScript object containing the options.
 ```javascript
 params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 ```
@@ -63,3 +63,44 @@ params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 * `negative_lut`: The color table name (built-in or custom) used by the negative side of the parametric pair.
 * `symmetric`: If true, sets the negative range of a parametric pair to the same size as the positive range.
 * `interpolation`: If true, image will have a smooth display (default true).
+
+###Color Tables
+Papaya supplies a range of color tables, but you can add your own custom color tables as well. To do so, create an array called `luts` and add color table objects, each with a `name` and `data` field. 
+
+The data field contains an array of "knots", each containing four values: distance along color table (0 to 1), red value (0 to 1), green value (0 to 1), blue value (0 to 1). The following example produces a "Red-to-Yellow-to-White" color table. You can also add a `gradation` field to specify if the color between knots should be interpolated (default) or if it should be a constant color (best for segmented regions).
+
+```javascript
+params["luts"] = [{"name": "Custom", "data":[[0, 1, 0, 0], [.5, 1, 1, 0], [1, 1, 1, 1]]}];
+```
+
+###DTI
+Papaya can render DTI data both as RGB and vector lines.
+
+* `dti`: true to indicate it should be rendered as DTI data (must be 3 series points)
+* `dtiColors`: true to display as RGB (default is true)
+* `dtiLines`: true to display as vector lines (default is false).  If dtiColors is also true, colored lines will be displayed.
+* `dtiMod`: true to indicate this image is used to modulate a DTI image (see dtiRef)
+* `dtiRef`: used when dtiMod is true to select which DTI image it applies to
+* `dtiModAlphaFactor`: 0 will essentially turn off the modulation, 1 applies it fully (default is 1).
+
+To display DTI as vector lines with color:
+```javascript
+var params = [];
+params["images"] = ["../data/dti_V1.nii.gz"];
+params["dti_V1.nii.gz"] = {dti:true, dtiLines:true, dtiColors:true};
+```
+
+To display DTI as color with FA:
+```javascript
+var params = [];
+params["images"] = ["../data/dti_V1.nii.gz", "../data/dti_FA.nii.gz"];
+params["dti_V1.nii.gz"] = {dti:true};
+params["dti_FA.nii.gz"] = {dtiMod:true, dtiRef:"dti_V1.nii.gz", dtiModAlphaFactor:0.75};
+```
+
+To overlay DTI with alpha on a T1:
+```
+var params = [];
+params["images"] = ["../data/sample_image.nii.gz", "../data/dti_V1.nii.gz"];
+params["dti_V1.nii.gz"] = {dti:true, alpha:0.5};
+```
