@@ -1,4 +1,4 @@
-###Basics
+###Building
 
 The Papaya project comes with a Talairach/MNI brain atlas.  See the [releases](https://github.com/rii-mango/Papaya/tree/master/release) folder for pre-built versions of Papaya that include this atlas.  To create a custom build of Papaya which includes this atlas, specify the `atlas` parameter:
 ```shell
