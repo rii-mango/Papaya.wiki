@@ -9,6 +9,9 @@ Learn how to usage Papaya on a webpage.
 ###[Configuration]()
 Learn how to configure Papaya to load images or specify other options.
 
+###User Interface Features
+A list of user interface features.
+
 ###How To Build Papaya
 Learn how to build a custom version of Papaya.
 
@@ -16,7 +19,10 @@ Learn how to build a custom version of Papaya.
 Learn how to use Atlases.
 
 ###Requirements
-###Screenshots
-###Supported Formats
-###User Interface Features
+The minimum browser versions that Papaya supports.
 
+###Screenshots
+Some example screenshots of what Papaya can do.
+
+###Supported Formats
+A list of image and surface file types that Papaya can read.
