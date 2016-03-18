@@ -4,6 +4,8 @@ The orthogonal slice viewer displays the axial, coronal, and sagittal plane inte
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/viewer.png)
 
 ###Controlling the Viewer
+Some of these controls options depend on configuration and may or may not be available.  The default configuration of Papaya should include all of these controls.
+
 ####Mouse Controls
 * (Left-click and drag) Change current coordinate.
 * (Right-click and drag) Adjust brightness/contrast.
