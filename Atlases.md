@@ -12,6 +12,12 @@ papaya-builder.sh -atlas myAtlas.xml
 
 In the example above, the myAtlas.xml file will specify the relative location of the atlas NIFTI file.  Both the XML and NIFTI file are needed to use the atlas in Papaya.
 
+###Usage
+The included atlas has both Talairach and MNI spaces available.  By default, the Talairach atlas will load.  To load in MNI space instead, specify the following parameter:
+```javascript
+params["atlas"] = "MNI (Nearest Grey Matter)";
+```
+
 ###Atlas Notes
 * Only one &lt;images&gt; tag in an XML file will be recognized.
 * For probabilistic atlases, only the &lt;summaryimagefile&gt; tag is currently supported.
