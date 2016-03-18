@@ -3,10 +3,10 @@ Papaya
 
 Papaya is a pure JavaScript medical research image viewer, supporting DICOM and NIFTI formats, compatible across a range of web browsers.  This orthogonal viewer supports overlays, atlases and surfaces. 
 
-###Usage
+###[Usage](https://github.com/rii-mango/Papaya/wiki/Usage)
 Learn how to usage Papaya on a webpage.
 
-###[Configuration]()
+###[Configuration](https://github.com/rii-mango/Papaya/wiki/Configuration)
 Learn how to configure Papaya to load images or specify other options.
 
 ###User Interface Features
