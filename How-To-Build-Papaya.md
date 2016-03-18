@@ -32,7 +32,7 @@ To encode image data so that it can load locally, specify the `local` option:
 papaya-builder.sh -images path/to/myImage.nii.gz -local
 ```
 
-To create a single HTML file that contains all JavaScript, CSS, and image data (great for sharing):
+To create a single HTML file that contains all JavaScript, CSS, and image data (useful for sharing):
 ```shell
 papaya-builder.sh -singlefile -images path/to/myImage.nii.gz -local
 ```
