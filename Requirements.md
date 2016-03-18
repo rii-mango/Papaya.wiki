@@ -1,4 +1,4 @@
-Papaya should work on most all modern desktop and mobile browsers with JavaScript enabled.  See below for a list of versions supported:
+Papaya should work on most all modern desktop and mobile browsers with JavaScript enabled.  See below for a list of minimum versions supported:
 
 ###Basic Papaya
 * Firefox: 7
