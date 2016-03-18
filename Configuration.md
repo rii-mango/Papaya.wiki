@@ -1,3 +1,7 @@
+###Configuration
+
+##Basics
+
 ```html
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
@@ -5,6 +9,11 @@
         <link rel="stylesheet" type="text/css" href="papaya.css" />
         <script type="text/javascript" src="papaya.js"></script>
         <title>Papaya Viewer</title>
+
+        <script type="text/javascript">
+            var params = [];
+            params["images"] = ["data/myImage.nii.gz"];
+        </script>
     </head>
 
     <body>
