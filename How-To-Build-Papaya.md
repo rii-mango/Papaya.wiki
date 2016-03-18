@@ -17,7 +17,7 @@ To add the default Talairach/MNI atlas:
 papaya-builder.sh -atlas
 ```
 
-To add your own atlas (see the [Atlases](https://github.com/rii-mango/Papaya/wiki/Atlases) section for more information):
+To add your own atlas (see the [Atlases](https://github.com/rii-mango/Papaya/wiki/How-To-Use-Atlases) section for more information):
 ```shell
 papaya-builder.sh -atlas myAtlas.xml
 ```
