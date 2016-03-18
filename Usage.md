@@ -16,7 +16,7 @@ This is the simplest case and will render a blank viewer.
 ```
 
 ###Parameters Usage
-To load images automatically or specify other options to be applied when the page loads, you need to add a script block in the `head` portion of the HTML file. Create a parameter array, then reference this variable in the papaya `div`.
+To load images automatically or specify other options to be applied when the page loads, you need to add a script block in the `head` portion of the HTML file. Create a parameter array, then reference this variable in the papaya `div`.  Learn more about available parameters [here](https://github.com/rii-mango/Papaya/wiki/Configuration).
 ```html
 <head>
     ...
@@ -24,9 +24,20 @@ To load images automatically or specify other options to be applied when the pag
         var params = [];
         ...
     </script>
-<head>
+</head>
 
 ...
 
 <div class="papaya" data-params="params"></div>
+```
+
+###URL Query Parameters
+Parameters can also be specified via the URL. For example: http://example.com/papaya/index.html?worldSpace=true  However, this method may not be compatible with all features.
+
+###Nested Usage
+By default, a Papaya viewer will maximize itself to fit the webpage, but a viewer can also be nested within a div and placed alongside text or other graphics. Multiple viewers can be used on the same webpage in this way.  When nested, the `expandable` parameter can be used to create a buttom to expand the nested viewer to full page size, then collapse it again.
+```html
+<div style="width:600px; height:600px;">
+    <div class="papaya" data-params="params"></div>
+</div>
 ```
