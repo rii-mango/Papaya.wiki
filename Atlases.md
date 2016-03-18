@@ -1,4 +1,4 @@
-###Building
+###Building an Atlas Into Papaya
 
 The Papaya project comes with a Talairach/MNI brain atlas.  See the [releases](https://github.com/rii-mango/Papaya/tree/master/release) folder for pre-built versions of Papaya that include this atlas.  To create a custom build of Papaya which includes this atlas, specify the `atlas` parameter:
 ```shell
@@ -12,7 +12,7 @@ papaya-builder.sh -atlas myAtlas.xml
 
 In the example above, the myAtlas.xml file will specify the relative location of the atlas NIFTI file.  Both the XML and NIFTI file are needed to use the atlas in Papaya.
 
-###Usage
+###Atlas Usage
 The included atlas has both Talairach and MNI spaces available.  By default, the Talairach atlas will load.  To load in MNI space instead, specify the following parameter:
 ```javascript
 params["atlas"] = "MNI (Nearest Grey Matter)";
