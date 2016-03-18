@@ -1,8 +1,10 @@
 ###Orthogonal Viewer
 
-<img src="https://github.com/rii-mango/Papaya/blob/master/docs/viewer.png" align="left"/> The orthogonal slice viewer displays the axial, coronal, and sagittal plane intersecting the currently selected coordinate.   Above the viewer is the toolbar which may contain menus, image buttons and coordinate mode buttons.  Beneath the viewer is the coordinate and atlas label display area.  Other features may be turned on or off based on [configuration](https://github.com/rii-mango/Papaya/wiki/Configuration).
+The orthogonal slice viewer displays the axial, coronal, and sagittal plane intersecting the currently selected coordinate.   Above the viewer is the toolbar which may contain menus, image buttons and coordinate mode buttons.  Beneath the viewer is the coordinate and atlas label display area.  Other features may be turned on or off based on [configuration](https://github.com/rii-mango/Papaya/wiki/Configuration).
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/viewer.png)
 
-###Mouse Controls
+###Controlling the Viewer
+####Mouse Controls
 * (Left-click and drag) Change current coordinate.
 * (Right-click and drag) Adjust brightness/contrast.
 * (Ctrl/Command)(Left-click and drag) Adjust brightness/contrast.
@@ -11,7 +13,7 @@
 * (&lt;) or (,) Decrement the timepoint.
 * (&gt;) or (.) Increment the timepoint.
 
-###Keyboard Controls
+####Keyboard Controls
 * (Spacebar) Cycle the main slice view.
 * (Page Up) or (') Increment the axial slice.
 * (Page Down) or (/) Decrement the axial slice.
@@ -19,6 +21,9 @@
 * (Arrow Right) and (Arrow Left) Change the sagittal slice.
 * (g) and (v) Change main slice, regardless of slice direction.
 * (o) Navigate viewer to the image origin.
+
+####Button Controls
+Depending on how the viewer is configured as well as the available space, on-screen button controls may appear overlaid onto the main slice viewer or as a control bar beneath the viewer.
 
 ###Drag-and-drop
 Image files can be dragged from the local file system and dropped onto the viewer in the browser window to load them.
@@ -50,3 +55,23 @@ From this menu you can select various application options.
     * _Radiological display_ – Select whether to use Radiological or Neurological display convention.
 * _Show Keyboard Reference_. Shows a list of keyboard commands.
 * _Show License_. Shows End-User License Agreement.
+
+###Toolbar
+####Image Stack
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack2.png) Each image loaded into the viewer is represented by an icon. Clicking an image stack icon will select that image as well as open a menu with more options. The coordinate display area shows the voxel values of the currently selected image.
+
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack_menu.png)
+* _Show Header_. Displays a dialog with a raw dump of the image header.
+* _Show Image Info_. Displays a dialog with a summary of image information, such as dimensions, orientation, etc.
+* _Range_. Adjust the minimum and maximum of the display range. Image display range can also be adjusted by right-clicking and dragging within the main slice view.
+* _Transparency_. Adjust the transparency level of overlays.
+* _Color Table_. Select a different color table.
+* _Open in Mango_. Select this to load the image in the desktop version of Mango.
+* _Hide/Show Overlay_. Select this to hide or show the overlay.
+* _Close Overlay_. Select this to remove the overlay from the display.
+
+####Coordinate Type Selection
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_index_space.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_world_space.png) Select between world space or index space. To align images of different dimensions, based on millimeter distances from an origin, select world space.
+
+####Expand/Collapse Nested Viewer
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_expand.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_collapse.png) Controls to expand or collapse nested viewers. When expanded, a nested viewer will occupy the entire page.
