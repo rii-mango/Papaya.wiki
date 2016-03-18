@@ -12,7 +12,7 @@ Learn how to configure Papaya to load images or specify other options.
 ###[User Interface Features](https://github.com/rii-mango/Papaya/wiki/User-Interface-Features)
 A list of user interface features.
 
-###How To Build Papaya
+###[How To Build Papaya](https://github.com/rii-mango/Papaya/wiki/How-To-Build-Papaya)
 Learn how to build a custom version of Papaya.
 
 ###How To Use Atlases
