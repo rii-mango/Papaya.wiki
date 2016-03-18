@@ -99,8 +99,54 @@ params["dti_FA.nii.gz"] = {dtiMod:true, dtiRef:"dti_V1.nii.gz", dtiModAlphaFacto
 ```
 
 To overlay DTI with alpha on a T1:
-```
+```javascript
 var params = [];
 params["images"] = ["../data/sample_image.nii.gz", "../data/dti_V1.nii.gz"];
 params["dti_V1.nii.gz"] = {dti:true, alpha:0.5};
 ```
+
+###Display Parameters
+The following parameters apply globally and do not pertain to specific image instances.  For example:
+```javascript
+var params = [];
+params["showOrientation"] = true;
+```
+
+* `showOrientation`: If true, automatically turn on orientation markers.
+* `smoothDisplay`: If false (defaults true), no linear interpolation is used when displaying images.
+* `radiological`: If true, automatically use radiological display mode.
+* `showRuler`: If true, the ruler will automatically be displayed.
+* `worldSpace`: If true, automatically use world space mode.
+* `syncOverlaySeries`: If true, will sync all overlays series to the same series point (default true).
+
+###UI Parameters
+The following parameters apply globally and affect UI features.  For example:
+```javascript
+var params = [];
+params["kioskMode"] = true;
+```
+
+* `combineParametric`: If true, parametric overlays will be combined into a single button/menu.
+* `expandable`: If true, an expand/collapse button will appear in the toolbar for nested viewers.
+* `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).
+* `kioskMode`: If true, the toolbar will be hidden and stored view preferences will be ignored.
+* `mainView`: The initial slice direction of the main view. Options: axial, coronal, sagittal (default axial).
+* `orthogonal`: If false (defaults true), a single slice direction will be displayed (see mainView).
+* `orthogonalTall`: If true, orthogonal slices will be arranged in a portrait orientation.
+* `showControls`: If false (defaults true), increment/decrement and goto buttons will be hidden.
+* `showControlBar`: If true (and showControls not false), control buttons will be displayed as a bar beneath the viewer.
+
+###Miscellaneous Parameters
+
+* `canOpenInMango`: If true, an 'Open in Mango' option will appear in each image button menu (experimental).
+* `coordinate`: The initial coordinate to navigate the viewer to (e.g., [0, 0, 0]). Type of coordinate depends on worldSpace.
+* `showEULA`: If true, the EULA will be shown automatically on first use.
+
+###Global Options
+These options are referenced globally and do not belong in the parameters block.  For example:
+```javascript
+papaya.Container.syncViewers = true;
+```
+
+* `papaya.Container.syncViewers`: If true, sync current coordinate in all viewers based on image indices.
+* `papaya.Container.syncViewersWorld`: If true, sync current coordinate in all viewers based on world space location.
