@@ -79,7 +79,7 @@ Papaya can read GIFTI surface data.  In order to load a surface, you must first 
 params["surfaces"] = ["data/mySurface.surf.gii"];
 ```
 
-Normally surface data is drawn with a grayscale color, however if the GIFTI file contains color data, these color will be used when displaying the surface.  You can also specify a solid color to be used:
+Normally surface data is drawn with a grayscale color, however if the GIFTI file contains color data, these colors will be used when displaying the surface.  You can also specify a solid color to be used:
 
 ```javascript
 params["mySurface.surf.gii"] = {color: [1, 0, 0]};  // red surface
