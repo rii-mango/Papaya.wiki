@@ -16,6 +16,9 @@ Learn how to use atlases.
 ###[How To Make a Color Table](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table)
 Learn how to create custom color tables.
 
+###[API](https://github.com/rii-mango/Papaya/wiki/API)
+Learn how to dynamically interact with Papaya data.
+
 ###[Screenshots](https://github.com/rii-mango/Papaya/wiki/Screenshots)
 Some example screenshots of what Papaya can do.
 
