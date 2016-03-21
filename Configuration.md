@@ -53,16 +53,16 @@ Certain options can be applied to image instances.  To specify an image, create 
 params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 ```
 
-* `min`: The display range minimum.
-* `max`: The display range maximum.
-* `minPercent`: The display range minimum as a percentage of image max.
-* `maxPercent`: The display range maximum as a percentage of image max.
-* `lut`: The color table name (built-in or custom).
 * `alpha`: The overlay image alpha level (0 to 1).
-* `parametric`: If true, loads two views of the same image, one in the positive and one in the negative range.
-* `negative_lut`: The color table name (built-in or custom) used by the negative side of the parametric pair.
-* `symmetric`: If true, sets the negative range of a parametric pair to the same size as the positive range.
 * `interpolation`: If true, image will have a smooth display (default true).
+* `lut`: The color table name (built-in or custom).
+* `negative_lut`: The color table name (built-in or custom) used by the negative side of the parametric pair.
+* `max`: The display range maximum.
+* `maxPercent`: The display range maximum as a percentage of image max.
+* `min`: The display range minimum.
+* `minPercent`: The display range minimum as a percentage of image max.
+* `parametric`: If true, loads two views of the same image, one in the positive and one in the negative range.
+* `symmetric`: If true, sets the negative range of a parametric pair to the same size as the positive range.
 
 ###Color Tables
 Papaya supplies a range of color tables, but you can add your own custom color tables as well. To do so, create an array called `luts` and add color table objects, each with a `name` and `data` field. 
@@ -76,12 +76,12 @@ params["luts"] = [{"name": "Custom", "data":[[0, 1, 0, 0], [.5, 1, 1, 0], [1, 1,
 ###DTI
 Papaya can render DTI data both as RGB and vector lines.
 
-* `dti`: true to indicate it should be rendered as DTI data (must be 3 series points)
-* `dtiColors`: true to display as RGB (default is true)
+* `dti`: true to indicate it should be rendered as DTI data (must be 3 series points).
+* `dtiColors`: true to display as RGB (default is true).
 * `dtiLines`: true to display as vector lines (default is false).  If dtiColors is also true, colored lines will be displayed.
-* `dtiMod`: true to indicate this image is used to modulate a DTI image (see dtiRef)
-* `dtiRef`: used when dtiMod is true to select which DTI image it applies to
+* `dtiMod`: true to indicate this image is used to modulate a DTI image (see dtiRef).
 * `dtiModAlphaFactor`: 0 will essentially turn off the modulation, 1 applies it fully (default is 1).
+* `dtiRef`: used when dtiMod is true to select which DTI image it applies to.
 
 To display DTI as vector lines with color:
 ```javascript
@@ -112,12 +112,13 @@ var params = [];
 params["showOrientation"] = true;
 ```
 
-* `showOrientation`: If true, automatically turn on orientation markers.
-* `smoothDisplay`: If false (defaults true), no linear interpolation is used when displaying images.
 * `radiological`: If true, automatically use radiological display mode.
+* `showOrientation`: If true, automatically turn on orientation markers.
 * `showRuler`: If true, the ruler will automatically be displayed.
-* `worldSpace`: If true, automatically use world space mode.
+* `smoothDisplay`: If false (defaults true), no linear interpolation is used when displaying images.
+* `surfaceLink`: If true, crosshairs and slice planes corresponding to the orthogonal slice viewer will appear in the surface viewer.
 * `syncOverlaySeries`: If true, will sync all overlays series to the same series point (default true).
+* `worldSpace`: If true, automatically use world space mode.
 
 ###UI Parameters
 The following parameters apply globally and affect UI features.  For example:
@@ -126,6 +127,7 @@ var params = [];
 params["kioskMode"] = true;
 ```
 
+* `allowScroll`: If false (defaults true), scrolling behavior will be disabled.
 * `combineParametric`: If true, parametric overlays will be combined into a single button/menu.
 * `expandable`: If true, an expand/collapse button will appear in the toolbar for nested viewers.
 * `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).
