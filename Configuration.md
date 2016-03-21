@@ -73,6 +73,23 @@ The data field contains an array of "knots", each containing four values: distan
 params["luts"] = [{"name": "Custom", "data":[[0, 1, 0, 0], [.5, 1, 1, 0], [1, 1, 1, 1]]}];
 ```
 
+You can also create a custom object with methods `lookupRed(index)`, `lookupGreen(index)` and `lookupBlue(index)`, where `index` is a value 0 to 255.  For example:
+```javascript
+var myCustomColorTable = function() { };
+
+myCustomColorTable.prototype.lookupRed(index) {
+    if (index > 128) return 255; else return 0;
+};
+
+myCustomColorTable.prototype.lookupRed(index) {
+    return 0;
+};
+
+myCustomColorTable.prototype.lookupRed(index) {
+    return 0;
+};
+```
+
 ###DTI
 Papaya can render DTI data both as RGB and vector lines.
 
