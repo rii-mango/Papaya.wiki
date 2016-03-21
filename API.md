@@ -1,3 +1,28 @@
+###How To Access Viewer Data
+The root, globally named reference for all Papaya viewer instances is `papayaContainers`.  This array contains one item per viewer instance (as more than one Papaya viewer instance can be created on a page).  If you only have a single instance on a page, you can access it like so:
+
+```javascript
+var myContainer = papayaContainers[0];
+```
+
+The class structure of every Papaya viewer instance is as follows:
+
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/uml.png)
+
+So to access the base volume of your viewer, you can use:
+
+```javascript
+papayaContainers[0].viewer.screenVolumes[0].volume
+```
+
+To find the image dimensions of the viewer, you can use:
+```javascript
+var dims = papayaContainers[0].viewer.screenVolumes[0].volume.header.imageDimensions;
+console.log(dims.xDim + " " + dims.yDim + " " + dims.zDim);
+```
+
+
+###API Methods
 The following functions are added as a convenience for dynamically interacting with Papaya.
 
 ```javascript
