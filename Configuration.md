@@ -90,7 +90,7 @@ If the surface and image data origins are aligned, you can apply the `surfaceLin
 params["surfaceLink"] = true;
 ```
 
-The GIFTI data may or may not contain RGBA information, but it must contain vertices, normals and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI format which is compatible with this feature.  FreeSurfer GIFTI data should also be compatible.
+The GIFTI data may or may not contain RGBA information, but it _must_ contain vertices, normals and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI format which is compatible with this feature.  FreeSurfer GIFTI data should also be compatible.
 
 ###DTI
 Papaya can render DTI data both as RGB and vector lines.
