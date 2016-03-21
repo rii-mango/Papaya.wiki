@@ -4,6 +4,10 @@ Learn how to use Papaya on a webpage.
 ###[Configuration](https://github.com/rii-mango/Papaya/wiki/Configuration)
 Learn how to configure Papaya to load images or specify other options.
 
+* [How To Load Image Data](https://github.com/rii-mango/Papaya/wiki/Configuration#images)
+* [How To Load Surface Data](https://github.com/rii-mango/Papaya/wiki/Configuration#surfaces)
+* [How To Load DTI Data](https://github.com/rii-mango/Papaya/wiki/Configuration#dti)
+
 ###[User Interface Features](https://github.com/rii-mango/Papaya/wiki/User-Interface-Features)
 A list of user interface features.
 
