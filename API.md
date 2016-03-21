@@ -12,7 +12,7 @@ The class structure of every Papaya viewer instance is as follows:
 So to access the base volume of your viewer, you can use:
 
 ```javascript
-var vol = papayaContainers[0].viewer.screenVolumes[0].volume
+var vol = papayaContainers[0].viewer.screenVolumes[0].volume;
 ```
 
 For example, to find the image dimensions of the viewer, you can use:
