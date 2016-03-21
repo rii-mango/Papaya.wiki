@@ -21,7 +21,7 @@ Learn how to use atlases.
 Learn how to create custom color tables.
 
 ###[API](https://github.com/rii-mango/Papaya/wiki/API)
-Learn how to dynamically interact with Papaya data.
+Learn how to dynamically interact with the Papaya instance.
 
 ###[Screenshots](https://github.com/rii-mango/Papaya/wiki/Screenshots)
 Some example screenshots of what Papaya can do.
