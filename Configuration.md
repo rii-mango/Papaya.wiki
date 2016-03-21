@@ -74,7 +74,7 @@ params["myImage.nii.gz"] = {lut: "Spectrum"};
 Besides these included color tables, you can also create your own [custom color tables](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table).
 
 ###Surfaces
-Papaya can read GIFTI surface data.  In order to load a surface, you must first load the associated image volume.  To load a surface, use the `surfaces` parameter:
+Papaya can read GIFTI surface data.  In order to load a surface, you must first load the associated image volume.  To load one or more surfaces, use the `surfaces` parameter:
 ```javascript
 params["surfaces"] = ["data/mySurface.surf.gii"];
 ```
