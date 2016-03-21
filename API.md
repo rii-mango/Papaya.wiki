@@ -15,7 +15,7 @@ So to access the base volume of your viewer, you can use:
 papayaContainers[0].viewer.screenVolumes[0].volume
 ```
 
-To find the image dimensions of the viewer, you can use:
+For example, to find the image dimensions of the viewer, you can use:
 ```javascript
 var dims = papayaContainers[0].viewer.screenVolumes[0].volume.header.imageDimensions;
 console.log(dims.xDim + " " + dims.yDim + " " + dims.zDim);
