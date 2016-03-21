@@ -71,7 +71,7 @@ Papaya includes several color tables: "Grayscale", "Spectrum", "Overlay (Positiv
 params["myImage.nii.gz"] = {lut: "Spectrum"};
 ```
 
-Besides these included color tables, see [here](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table) to learn how to create your own custom color tables.
+Besides these included color tables, you can also create your own [custom color tables](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table).
 
 ###DTI
 Papaya can render DTI data both as RGB and vector lines.
