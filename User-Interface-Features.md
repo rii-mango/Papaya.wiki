@@ -1,6 +1,7 @@
 ###Orthogonal Viewer
 
 The orthogonal slice viewer displays the axial, coronal, and sagittal plane intersecting the currently selected coordinate.   Above the viewer is the toolbar which may contain menus, image buttons and coordinate mode buttons.  Beneath the viewer is the coordinate and atlas label display area.  Other features may be turned on or off based on [configuration](https://github.com/rii-mango/Papaya/wiki/Configuration).
+
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/viewer.png)
 
 ###Controlling the Viewer
