@@ -9,7 +9,7 @@ params["myImage.nii.gz"]  = {lut:"Custom"};
 ```
 
 ###Custom Color Table (Function)
-You can also create a custom object with methods `lookupRed(index)`, `lookupGreen(index)` and `lookupBlue(index)`, where `index` is a value 0 to 255.  That is, for each pixel, its value will be used to lookup red, green and blue values.  For example, this color table will create red pixels whereever the pixel value is greater than 128, or black otherwise:
+You can also create a custom object with methods `lookupRed(index)`, `lookupGreen(index)` and `lookupBlue(index)`, where `index` is a value 0 to 255.  That is, for each pixel, its value will be used to lookup red, green and blue values.  For example, this color table will create red pixels wherever the pixel value is greater than 128, or black otherwise:
 ```javascript
 var myCustomColorTable = function() { };
 
