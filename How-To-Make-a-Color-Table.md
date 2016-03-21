@@ -17,11 +17,11 @@ myCustomColorTable.prototype.lookupRed(index) {
     if (index > 128) return 255; else return 0;
 };
 
-myCustomColorTable.prototype.lookupRed(index) {
+myCustomColorTable.prototype.lookupGreen(index) {
     return 0;
 };
 
-myCustomColorTable.prototype.lookupRed(index) {
+myCustomColorTable.prototype.lookupBlue(index) {
     return 0;
 };
 ```
