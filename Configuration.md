@@ -137,6 +137,7 @@ params["kioskMode"] = true;
 * `orthogonalTall`: If true, orthogonal slices will be arranged in a portrait orientation.
 * `showControls`: If false (defaults true), increment/decrement and goto buttons will be hidden.
 * `showControlBar`: If true (and showControls not false), control buttons will be displayed as a bar beneath the viewer.
+* `showImageButtons`: If false (defaults true), buttons which represent loaded images will not be displayed.
 
 ###Miscellaneous Parameters
 
