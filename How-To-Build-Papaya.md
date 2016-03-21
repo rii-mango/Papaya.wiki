@@ -38,4 +38,4 @@ papaya-builder.sh -singlefile -images path/to/myImage.nii.gz -local
 ```
 
 ###Mango Front End
-The application [Mango](http://rii.uthscsa.edu/mango) contains a front-end GUI for papaya-builder.  It can be found in the Image menu.  Learn more about it [here](http://rii.uthscsa.edu/mango/mango_guide_image.html#createwebpage).
+The application [Mango](http://rii.uthscsa.edu/mango) contains a front end GUI for papaya-builder.  It can be found in the Image menu.  Learn more about it [here](http://rii.uthscsa.edu/mango/mango_guide_image.html#createwebpage).
