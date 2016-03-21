@@ -11,7 +11,10 @@ A list of user interface features.
 Learn how to build a custom version of Papaya.
 
 ###[How To Use Atlases](https://github.com/rii-mango/Papaya/wiki/How-To-Use-Atlases)
-Learn how to use Atlases.
+Learn how to use atlases.
+
+###[How To Make a Color Table](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table)
+Learn how to create custom color tables.
 
 ###[Screenshots](https://github.com/rii-mango/Papaya/wiki/Screenshots)
 Some example screenshots of what Papaya can do.
