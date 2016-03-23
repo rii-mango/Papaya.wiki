@@ -31,7 +31,7 @@ papaya-builder.sh -images path/to/myImage.nii.gz
 ```
 
 ###Building for Local Usage
-When building for local usage, image data is Base64 encoded and stored in a JavaScript file.
+In order to produce a web page that will automatically load an image when opened locally (as opposed to a web server), you must use the `local` option.  When building for local usage, image data is Base64 encoded and stored in a JavaScript file.
 
 To encode image data so that it can load locally, specify the `local` option:
 ```shell
