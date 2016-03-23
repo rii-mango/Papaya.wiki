@@ -2,7 +2,7 @@
 
 The [releases](https://github.com/rii-mango/Papaya/tree/master/release) folder contains various pre-built versions of Papaya (e.g., with an atlas or without).  However, you can customize a build of Papaya further by using `papaya-builder.sh`.  A complete list of options can be found on the [Papaya Builder](https://github.com/rii-mango/Papaya-Builder) project page.  See below for a few example uses.
 
-The standard build, which includes JQuery and DICOM support:
+To produce the standard build, which includes JQuery and DICOM support:
 ```shell
 papaya-builder.sh
 ```
