@@ -7,7 +7,7 @@ The standard build, which includes JQuery and DICOM support:
 papaya-builder.sh
 ```
 
-###Smallest build
+###Minimal Build
 This is the smallest build and does not contain JQuery or DICOM support.  (Papaya still requires JQuery, but if you page already loads it, you can remove it from the Papaya build.)
 ```shell
 papaya-builder.sh -nojquery -nodicom
