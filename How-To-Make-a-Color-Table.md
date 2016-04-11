@@ -13,15 +13,15 @@ You can also create a custom object with methods `lookupRed(index)`, `lookupGree
 ```javascript
 var myCustomColorTable = function() { };
 
-myCustomColorTable.prototype.lookupRed(index) {
+myCustomColorTable.prototype.lookupRed = function (index) {
     if (index > 128) return 255; else return 0;
 };
 
-myCustomColorTable.prototype.lookupGreen(index) {
+myCustomColorTable.prototype.lookupGreen = function (index) {
     return 0;
 };
 
-myCustomColorTable.prototype.lookupBlue(index) {
+myCustomColorTable.prototype.lookupBlue = function (index) {
     return 0;
 };
 ```
