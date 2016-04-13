@@ -161,7 +161,7 @@ params["kioskMode"] = true;
 ###Miscellaneous Parameters
 
 * `canOpenInMango`: If true, an 'Open in Mango' option will appear in each image button menu (experimental).  If Mango is installed on the user's computer, selecting this option will open it in Mango.
-* `contextManager`: If defined, this object can be used to open a context menu when right-clicking (tap-and-hold on phones) and receive action messages when selections are made (experimental).
+* `contextManager`: If defined, this object can be used to open a context menu when right-clicking (tap-and-hold on phones) and receive action messages when selections are made (experimental).  Click [here](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Context-Manager) to learn more about context managers.
 * `loadingComplete`: If this callback function is defined, it will be called once all data has loaded in the viewer.
 * `showEULA`: If true, the EULA will be shown automatically on first use.
 
