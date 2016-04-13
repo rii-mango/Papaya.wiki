@@ -61,7 +61,7 @@ params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 * `maxPercent`: The display range maximum as a percentage of image max.
 * `min`: The display range minimum.
 * `minPercent`: The display range minimum as a percentage of image max.
-* `parametric`: If true, loads two views of the same image, one in the positive and one in the negative range.
+* `parametric`: If true, loads two views of the same image, one in the positive and one in the negative range.  (Also see `combineParametric`.)
 * `symmetric`: If true, sets the negative range of a parametric pair to the same size as the positive range.
 
 ###Color Tables
@@ -149,7 +149,8 @@ params["kioskMode"] = true;
 * `allowScroll`: If false (defaults true), scrolling behavior will be disabled.
 * `combineParametric`: If true, parametric overlays will be combined into a single button/menu.
 * `expandable`: If true, an expand/collapse button will appear in the toolbar for nested viewers.
-* `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).  To make a nice fullscreen display, set to fullScreenPadding=false, kioskMode=true, showControlBar=false, and set the page background to black.
+* `fullScreen`: This is a shortcut for fullScreenPadding=false, kioskMode=true, showControlBar=false, and setting the page background to black.
+* `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).
 * `kioskMode`: If true, the toolbar will be hidden and stored view preferences will be ignored.
 * `mainView`: The initial slice direction of the main view. Options: axial, coronal, sagittal (default axial).
 * `orthogonal`: If false (defaults true), a single slice direction will be displayed (see mainView).
