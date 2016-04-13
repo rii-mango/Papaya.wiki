@@ -18,6 +18,11 @@ The included atlas has both Talairach and MNI spaces available.  By default, the
 params["atlas"] = "MNI (Nearest Grey Matter)";
 ```
 
+Typically, papaya-builder.sh will embed the URL location of the atlas image inside papaya.js.  However, if you want to place the atlas image at an alternative location, you can use:
+```javascript
+params["atlasURL"] = "atlas/myAtlas.nii.gz";
+```
+
 ###Atlas Notes
 * Only one &lt;images&gt; tag in an XML file will be recognized.
 * For probabilistic atlases, only the &lt;summaryimagefile&gt; tag is currently supported.
