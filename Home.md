@@ -20,6 +20,9 @@ Learn how to use atlases.
 ###[How To Make a Color Table](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table)
 Learn how to create custom color tables.
 
+###[How To Make a Context Manager](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Context-Manager)
+Learn how to make a context manager.
+
 ###[API](https://github.com/rii-mango/Papaya/wiki/API)
 Learn how to dynamically interact with the Papaya instance.
 
