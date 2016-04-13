@@ -41,3 +41,28 @@ By default, a Papaya viewer will maximize itself to fit the webpage, but a viewe
     <div class="papaya" data-params="params"></div>
 </div>
 ```
+
+###Mobile Usage
+The following meta tags are recommended for a better experience on mobile devices.
+```html
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+	<head>
+	    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+
+	    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
+	    <meta name="apple-mobile-web-app-capable" content="yes">
+	    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+	    <link rel="stylesheet" type="text/css" href="papaya.css" />
+	    <script type="text/javascript" src="papaya.js"></script>
+
+	    <title>Papaya</title>
+	</head>
+
+	<body>
+	    <div class="papaya"></div>
+	</body>
+</html>
+```
