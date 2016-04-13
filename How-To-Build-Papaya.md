@@ -45,5 +45,10 @@ To create a single HTML file that contains all JavaScript, CSS, and image data (
 papaya-builder.sh -singlefile -images path/to/myImage.nii.gz -local
 ```
 
+To [configure](https://github.com/rii-mango/Papaya/wiki/Configuration#images) the web page to load encoded image automatically, use the `encodedImages` parameter:
+```javascript
+params["encodedImages"] = ["myImage"];
+```
+
 ###Mango Front End
 The application [Mango](http://rii.uthscsa.edu/mango) contains a front end GUI for papaya-builder.  It can be found in the Image menu.  Learn more about it [here](http://rii.uthscsa.edu/mango/mango_guide_image.html#createwebpage).
