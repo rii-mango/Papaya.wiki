@@ -13,6 +13,11 @@ var ctxManager = function() {
     this.loggedPoints = [];
 };
 
+
+/**
+ * Menu data (can contain submenus).
+ * @type {{label: string, items: *[]}}
+ */
 ctxManager.menudata = {"label": "Test",
     "items": [
         {"label": "Log Point", "action": "Context-Log"},
@@ -20,10 +25,21 @@ ctxManager.menudata = {"label": "Test",
     ]
 };
 
+/**
+ * Returns menu options at image position.
+ * @param x
+ * @param y
+ * @param z
+ * @returns {{label: string, items: *[]}|*}
+ */
 ctxManager.prototype.getContextAtImagePosition = function(x, y, z) {
     return ctxManager.menudata;
 };
 
+/**
+ * Callback when menu option is selected.
+ * @param action
+ */
 ctxManager.prototype.actionPerformed = function(action) {
     if (action === "Log") {
         var currentCoor = papayaContainers[0].viewer.cursorPosition;
@@ -36,6 +52,10 @@ ctxManager.prototype.actionPerformed = function(action) {
     papayaContainers[0].viewer.drawViewer();
 };
 
+/**
+ * This provides an opportunity for the context manager to draw to the viewer context.
+ * @param ctx
+ */
 ctxManager.prototype.drawToViewer = function(ctx) {
     var ctr;
     var slice = papayaContainers[0].viewer.mainImage;
@@ -50,6 +70,9 @@ ctxManager.prototype.drawToViewer = function(ctx) {
     }
 };
 
+/**
+ * Called when image position changes.
+ */
 ctxManager.prototype.clearContext = function() {
     // do nothing
 };
