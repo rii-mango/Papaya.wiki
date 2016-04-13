@@ -149,7 +149,7 @@ params["kioskMode"] = true;
 * `allowScroll`: If false (defaults true), scrolling behavior will be disabled.
 * `combineParametric`: If true, parametric overlays will be combined into a single button/menu.
 * `expandable`: If true, an expand/collapse button will appear in the toolbar for nested viewers.
-* `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).
+* `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).  To make a nice fullscreen display, set to fullScreenPadding=false,kioskMode=true,showControlBar=false, and set the page background to black.
 * `kioskMode`: If true, the toolbar will be hidden and stored view preferences will be ignored.
 * `mainView`: The initial slice direction of the main view. Options: axial, coronal, sagittal (default axial).
 * `orthogonal`: If false (defaults true), a single slice direction will be displayed (see mainView).
