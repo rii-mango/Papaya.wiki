@@ -53,7 +53,7 @@ ctxManager.prototype.actionPerformed = function(action) {
 };
 
 /**
- * This provides an opportunity for the context manager to draw to the viewer context.
+ * This provides an opportunity for the context manager to draw to the viewer canvas.
  * @param ctx
  */
 ctxManager.prototype.drawToViewer = function(ctx) {
