@@ -130,7 +130,7 @@ The following parameters apply globally and do not pertain to specific image ins
 var params = [];
 params["showOrientation"] = true;
 ```
-
+* `coordinate`: The initial coordinate to navigate the viewer to (e.g., [0, 0, 0]). Type of coordinate depends on worldSpace.
 * `radiological`: If true, automatically use radiological display mode.
 * `showOrientation`: If true, automatically turn on orientation markers.
 * `showRuler`: If true, the ruler will automatically be displayed.
@@ -161,9 +161,9 @@ params["kioskMode"] = true;
 ###Miscellaneous Parameters
 
 * `canOpenInMango`: If true, an 'Open in Mango' option will appear in each image button menu (experimental).  If Mango is installed on the user's computer, selecting this option will open it in Mango.
-* `coordinate`: The initial coordinate to navigate the viewer to (e.g., [0, 0, 0]). Type of coordinate depends on worldSpace.
-* `showEULA`: If true, the EULA will be shown automatically on first use.
+* `contextManager`: If defined, this object can be used to open a context menu when right-clicking (tap-and-hold on phones) and receive action messages when selections are made.
 * `loadingComplete`: If this callback function is defined, it will be called once all data has loaded in the viewer.
+* `showEULA`: If true, the EULA will be shown automatically on first use.
 
 ###Global Options
 These options are referenced globally and do not belong in the parameters block.  For example:
