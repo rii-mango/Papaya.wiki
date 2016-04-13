@@ -163,6 +163,7 @@ params["kioskMode"] = true;
 * `canOpenInMango`: If true, an 'Open in Mango' option will appear in each image button menu (experimental).  If Mango is installed on the user's computer, selecting this option will open it in Mango.
 * `coordinate`: The initial coordinate to navigate the viewer to (e.g., [0, 0, 0]). Type of coordinate depends on worldSpace.
 * `showEULA`: If true, the EULA will be shown automatically on first use.
+* `loadingComplete`: If this callback function is defined, it will be called once all data has loaded in the viewer.
 
 ###Global Options
 These options are referenced globally and do not belong in the parameters block.  For example:
