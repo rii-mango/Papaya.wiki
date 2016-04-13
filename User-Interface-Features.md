@@ -37,8 +37,9 @@ From this menu you can select files to display in the viewer.
 
 * _Add Image_. Opens a file dialog from which you can select an image to load.
 * _Add Surface_. Opens a file dialog from which you can select a surface file.
-* _Add DICOM Folder_. (Chrome Only) Opens a file dialog from which you can select a folder. All DICOM files in the folder will be processed and a selection dialog of all found series will be presented.
 * _Add [Image Name]_. Loads this image in the viewer.
+* _Add DICOM Folder_. (Chrome Only) Opens a file dialog from which you can select a folder. All DICOM files in the folder will be processed and a selection dialog of all found series will be presented.
+* _Add DTI Vector Series_. Opens a file dialog from which you can select a DTI vector series.
 * _Close All_. Closes all loaded images in the viewer.
 
 ####View Menu
