@@ -3,7 +3,7 @@ A context manager can be used to add special features accessible via a location-
 
 To add a context manager, include the `contextManager` parameter:
 ```javascript
-params["contextManager"] = new ctxManager();
+params["contextManager"] = new myCtxManager();
 ```
 
 In the example below, using the context menu, a user is given the option of logging points and clearing logged points.  In this example, a logged point is represented as a persistent red dot.
