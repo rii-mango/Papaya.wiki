@@ -26,7 +26,7 @@ Some of these controls options depend on configuration and may or may not be ava
 * (o) Navigate viewer to the image origin.
 
 ####Button Controls
-Depending on how the viewer is configured as well as the available space, on-screen button controls may appear overlaid onto the main slice viewer or as a control bar beneath the viewer.
+Depending on how the viewer is configured as well as the available space, on-screen button controls (e.g., move crosshairs, move within series, swap main view) may appear overlaid onto the main slice viewer or as a control bar beneath the viewer.
 
 ###Drag-and-drop
 Image files can be dragged from the local file system and dropped onto the viewer in the browser window to load them.
