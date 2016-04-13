@@ -65,6 +65,8 @@ From this menu you can select various application options.
 ####Image Stack
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack2.png) Each image loaded into the viewer is represented by an icon. Clicking an image stack icon will select that image as well as open a menu with more options. The coordinate display area shows the voxel values of the currently selected image.
 
+Depending on the type of image which is loaded, different options may appear.  Below are two examples: a typical overlay (left) and a DTI image (right).
+
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack_menu.png)
 * _Show Header_. Displays a dialog with a raw dump of the image header.
 * _Show Image Info_. Displays a dialog with a summary of image information, such as dimensions, orientation, etc.
@@ -74,6 +76,11 @@ From this menu you can select various application options.
 * _Open in Mango_. Select this to load the image in the desktop version of Mango.
 * _Hide/Show Overlay_. Select this to hide or show the overlay.
 * _Close Overlay_. Select this to remove the overlay from the display.
+* _Display Colors_. Displays DTI images as RGB
+* _Display Lines_. Displays DTI images as lines.
+* _Display Lines & Colors_. Displays DTI images as colored lines.
+* _Modulate with_. Opens a file dialog to select an image to modulate the DTI.
+* _Modulation_. Adjust the modulation amount.
 
 ####Coordinate Type Selection
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_index_space.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_world_space.png) Select between world space or index space. To align images of different dimensions, based on millimeter distances from an origin, select world space.
