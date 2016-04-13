@@ -1,4 +1,12 @@
+###Context Manager
+A context manager can be used to add special features accessible via a location-based context menu.  (On mobile phone browsers, a tap-and-hold gesture will trigger the context menu for the crosshairs location.)
 
+To add a context manager, include the `contextManager` parameter:
+```javascript
+params["contextManager"] = new ctxManager();
+```
+
+In the example below, using the context menu, a user is given the option of logging points and clearing logged points.  In this example, a logged point is represented as a persistent red dot.
 
 ```javascript
 var ctxManager = function() {
