@@ -152,7 +152,7 @@ params["kioskMode"] = true;
 * `fullScreen`: This is a shortcut for fullScreenPadding=false, kioskMode=true, showControlBar=false, and setting the page background to black.
 * `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).
 * `kioskMode`: If true, the toolbar will be hidden and stored view preferences will be ignored.
-* `mainView`: The initial slice direction of the main view. Options: axial, coronal, sagittal (default axial).
+* `mainView`: The initial slice direction of the main view. Options: axial, coronal, sagittal, surface (default axial).
 * `orthogonal`: If false (defaults true), a single slice direction will be displayed (see mainView).
 * `orthogonalTall`: If true, orthogonal slices will be arranged in a portrait orientation.
 * `showControls`: If false (defaults true), increment/decrement and goto buttons will be hidden.
