@@ -79,6 +79,7 @@ Depending on the type of image which is loaded, different options may appear.  B
 * _Show Header_. Displays a dialog with a raw dump of the image header.
 * _Show Image Info_. Displays a dialog with a summary of image information, such as dimensions, orientation, etc.
 * _Range_. Adjust the minimum and maximum of the display range. Image display range can also be adjusted by right-clicking and dragging within the main slice view.
+* _Load Negatives_. Select to load another instance of this image with a negative display range.
 * _Transparency_. Adjust the transparency level of overlays.
 * _Color Table_. Select a different color table.
 * _Open in Mango_. Select this to load the image in the desktop version of Mango.
