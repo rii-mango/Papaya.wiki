@@ -49,16 +49,24 @@ From this menu you can select view options.
 * _Ruler_ – Select whether to display a ruler (ruler units are in millimeters).
 * _Main Crosshairs_ – Select whether to display crosshairs on main slice view.
 * _Lower Crosshairs_ – Select whether to display crosshairs on lower slice views.
+* _Surface Planes_ – Select whether to display active slice planes on the surface view.
 
-####Options Menu
-From this menu you can select various application options.
+####Settings Menu
+From this menu you can change and store various application options.
 
-* _Preferences_. Manage application preferences.
+* _Viewer Preferences_. Manage viewer preferences.
     * _Coordinate display of_ – Select whether the coordinate display pertains to the mouse or crosshairs location.
     * _Scroll wheel behavior_ – Select whether scroll wheel controls zoom or slice increment.
     * _Smooth display_ – Select whether to display actual voxels or smoothed images.
     * _Radiological display_ – Select whether to use Radiological or Neurological display convention.
+* _Surface Preferences_. Manager surface viewer preferences.
+    * _Background color_ – Select a background color for the surface viewer.
+
+####Help Menu
+From this menu you can select help references.
+
 * _Show Keyboard Reference_. Shows a list of keyboard commands.
+* _Show Mouse Reference_. Shows a list of mouse commands.
 * _Show License_. Shows End-User License Agreement.
 
 ###Toolbar
