@@ -59,7 +59,7 @@ From this menu you can change and store various application options.
     * _Scroll wheel behavior_ – Select whether scroll wheel controls zoom or slice increment.
     * _Smooth display_ – Select whether to display actual voxels or smoothed images.
     * _Radiological display_ – Select whether to use Radiological or Neurological display convention.
-* _Surface Preferences_. Manager surface viewer preferences.
+* _Surface Preferences_. Manage surface viewer preferences.
     * _Background color_ – Select a background color for the surface viewer.
 
 ####Help Menu
