@@ -135,6 +135,7 @@ params["showOrientation"] = true;
 * `showOrientation`: If true, automatically turn on orientation markers.
 * `showRuler`: If true, the ruler will automatically be displayed.
 * `smoothDisplay`: If false (defaults true), no linear interpolation is used when displaying images.
+* `surfaceBackground`: Set to one of the following: "Black", "Dark Gray", "Gray" (default), "Light Gray", "White".
 * `surfaceLink`: If true, crosshairs and slice planes corresponding to the orthogonal slice viewer will appear in the surface viewer.
 * `syncOverlaySeries`: If true, will sync all overlays series to the same series point (default true).
 * `worldSpace`: If true, automatically use world space mode.
