@@ -61,6 +61,8 @@ params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 * `maxPercent`: The display range maximum as a percentage of image max.
 * `min`: The display range minimum.
 * `minPercent`: The display range minimum as a percentage of image max.
+* `rotation`: An array of rotation degrees about each of the three axes (e.g., [0,0,45] = 45 rotation about Z axis)
+* `rotationPoint`: The point of rotation.  Options are "center" (default), "origin", or "crosshairs".
 * `parametric`: If true, loads two views of the same image, one in the positive and one in the negative range.  (Also see `combineParametric`.)
 * `symmetric`: If true, sets the negative range of a parametric pair to the same size as the positive range.
 
