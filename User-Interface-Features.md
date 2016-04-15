@@ -90,6 +90,13 @@ Depending on the type of image which is loaded, different options may appear.  B
 * _Display Lines & Colors_. Displays DTI images as colored lines.
 * _Modulate with_. Opens a file dialog to select an image to modulate the DTI.
 * _Modulation_. Adjust the modulation amount.
+* _Rotation_. Rotate the the image about the X, Y, or Z axis.
+
+###Rotation
+The base image can be rotated about the X, Y, or Z axis.  The point of rotation can be selected as either the center of image space, the image origin, or at the current location of the crosshairs.
+
+![](https://github.com/rii-mango/Papaya/blob/master/docs/images/rotation.png)
+
 
 ####Coordinate Type Selection
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_index_space.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_world_space.png) Select between world space or index space. To align images of different dimensions, based on millimeter distances from an origin, select world space.
