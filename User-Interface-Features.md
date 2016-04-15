@@ -73,7 +73,7 @@ From this menu you can select help references.
 ####Image Stack
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack2.png) Each image loaded into the viewer is represented by an icon. Clicking an image stack icon will select that image as well as open a menu with more options. The coordinate display area shows the voxel values of the currently selected image.
 
-Depending on the type of image which is loaded, different options may appear.  Below are two examples: a typical overlay (left) and a DTI image (right).
+Depending on the type of image which is loaded, different options may appear.  Below are three examples: a base image (left), a typical overlay (center) and a DTI image (right).
 
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack_menu.png)
 * _Show Header_. Displays a dialog with a raw dump of the image header.
