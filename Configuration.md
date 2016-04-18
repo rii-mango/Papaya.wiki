@@ -168,6 +168,7 @@ params["kioskMode"] = true;
 * `contextManager`: If defined, this object can be used to open a context menu when right-clicking (tap-and-hold on phones) and receive action messages when selections are made (experimental).  Click [here](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Context-Manager) to learn more about context managers.
 * `loadingComplete`: If this callback function is defined, it will be called once all data has loaded in the viewer.
 * `showEULA`: If true, the EULA will be shown automatically on first use.
+* `atlasURL`: If true, override the default location of the atlas image file.
 
 ###Global Options
 These options are referenced globally and do not belong in the parameters block.  For example:
