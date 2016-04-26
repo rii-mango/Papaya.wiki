@@ -23,3 +23,6 @@ Compressed:
 * .surf.gii (ASCII, Base64, and GZIP-Base64)
   * GIFTI data must contain vertices, normals and triangle indices
   * GIFTI data may optionally contain color data
+
+###Mango Surface
+* .surf (v1.4 & v1.5)
