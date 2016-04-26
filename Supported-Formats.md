@@ -1,9 +1,9 @@
-###NIFTI
+###[NIFTI](http://nifti.nimh.nih.gov/)
 * NIFTI-1 (.nii and .nii.gz)
 * NIFTI-2 (.nii and .nii.gz)
 
 
-###DICOM
+###[DICOM](http://dicom.nema.org/)
 Uncompressed:
 * 1.2.840.10008.1.2 (Implicit VR Little Endian)
 * 1.2.840.10008.1.2.1 (Explicit VR Little Endian)
@@ -19,10 +19,10 @@ Compressed:
 * 1.2.840.10008.1.2.4.91 (JPEG 2000 Image Compression)
 * 1.2.840.10008.1.2.5 (RLE Lossless)
 
-###GIFTI
+###[GIFTI](https://www.nitrc.org/projects/gifti/)
 * .surf.gii (ASCII, Base64, and GZIP-Base64)
   * GIFTI data must contain vertices, normals and triangle indices
   * GIFTI data may optionally contain color data
 
-###Mango Surface
+###[Mango Surface](http://rii.uthscsa.edu/mango/)
 * .surf (v1.4 & v1.5)
