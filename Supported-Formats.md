@@ -24,5 +24,5 @@ Compressed:
   * GIFTI data must contain vertices, normals and triangle indices
   * GIFTI data may optionally contain color data
 
-###[Mango Surface](http://rii.uthscsa.edu/mango/)
+###[Mango Surface](http://rii.uthscsa.edu/mango/mango_surface_spec.html)
 * .surf (v1.4 & v1.5)
