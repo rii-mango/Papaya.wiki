@@ -87,11 +87,6 @@ Surface data is drawn in grayscale unless the GIFTI file contains color data.  Y
 params["mySurface.surf.gii"] = {color: [1, 0, 0]};  // red surface
 ```
 
-If the surface and image data origins are aligned, you can apply the `surfaceLink` parameter which will draw translucent slice planes that correspond to the current orthogonal image planes.
-```javascript
-params["surfaceLink"] = true;
-```
-
 The GIFTI data may or may not contain RGBA information, but it _must_ contain vertices, normals and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI format which is compatible with this feature.  FreeSurfer GIFTI data should also be compatible.
 
 ###DTI
@@ -136,9 +131,10 @@ params["showOrientation"] = true;
 * `radiological`: If true, automatically use radiological display mode.
 * `showOrientation`: If true, automatically turn on orientation markers.
 * `showRuler`: If true, the ruler will automatically be displayed.
+* `showSurfaceCrosshairs`: If true, crosshairs corresponding to the orthogonal slice viewer will appear in the surface viewer.
+* `showSurfacePlanes`: If true, planes corresponding to the orthogonal slice viewer will appear in the surface viewer.
 * `smoothDisplay`: If false (defaults true), no linear interpolation is used when displaying images.
 * `surfaceBackground`: Set to one of the following: "Black", "Dark Gray", "Gray" (default), "Light Gray", "White".
-* `surfaceLink`: If true, crosshairs and slice planes corresponding to the orthogonal slice viewer will appear in the surface viewer.
 * `syncOverlaySeries`: If true, will sync all overlays series to the same series point (default true).
 * `worldSpace`: If true, automatically use world space mode.
 
