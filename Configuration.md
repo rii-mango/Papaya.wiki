@@ -131,7 +131,6 @@ params["showOrientation"] = true;
 * `radiological`: If true, automatically use radiological display mode.
 * `showOrientation`: If true, automatically turn on orientation markers.
 * `showRuler`: If true, the ruler will automatically be displayed.
-* `showSurfaceCrosshairs`: If true, crosshairs corresponding to the orthogonal slice viewer will appear in the surface viewer.
 * `showSurfacePlanes`: If true, planes corresponding to the orthogonal slice viewer will appear in the surface viewer.
 * `smoothDisplay`: If false (defaults true), no linear interpolation is used when displaying images.
 * `surfaceBackground`: Set to one of the following: "Black", "Dark Gray", "Gray" (default), "Light Gray", "White".
