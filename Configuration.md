@@ -81,10 +81,10 @@ Papaya can read GIFTI surface data.  In order to load a surface, you must first 
 params["surfaces"] = ["data/mySurface.surf.gii"];
 ```
 
-Surface data is drawn in grayscale unless the GIFTI file contains color data.  You can also specify a solid color as an [r, g, b] array:
+Surface data is drawn in grayscale unless the GIFTI file contains color data.  You can also specify a solid color as an [r, g, b] array and/or an alpha level:
 
 ```javascript
-params["mySurface.surf.gii"] = {color: [1, 0, 0]};  // red surface
+params["mySurface.surf.gii"] = {color: [1, 0, 0], alpha: 0.5};  // red translucent surface
 ```
 
 The GIFTI data may or may not contain RGBA information, but it _must_ contain vertices, normals and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI format which is compatible with this feature.  FreeSurfer GIFTI data should also be compatible.
