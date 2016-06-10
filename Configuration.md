@@ -76,18 +76,18 @@ params["myImage.nii.gz"] = {lut: "Spectrum"};
 Besides these included color tables, you can also create your own [custom color tables](https://github.com/rii-mango/Papaya/wiki/How-To-Make-a-Color-Table).
 
 ###Surfaces
-Papaya can read GIFTI surface data.  In order to load a surface, you must first load the associated image volume.  To load one or more surfaces, use the `surfaces` parameter:
+Papaya can read GIFTI and Mango surface data.  In order to load a surface, you must first load the associated image volume.  To load one or more surfaces, use the `surfaces` parameter:
 ```javascript
 params["surfaces"] = ["data/mySurface.surf.gii"];
 ```
 
-Surface data is drawn in grayscale unless the GIFTI file contains color data.  You can also specify a solid color as an [r, g, b] array and/or an alpha level:
+Surface data is drawn in grayscale unless the file contains color data.  You can also specify a solid color as an [r, g, b] array and/or an alpha level:
 
 ```javascript
 params["mySurface.surf.gii"] = {color: [1, 0, 0], alpha: 0.5};  // red translucent surface
 ```
 
-The GIFTI data may or may not contain RGBA information, but it _must_ contain vertices, normals and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI format which is compatible with this feature.  FreeSurfer GIFTI data should also be compatible.
+The surface data may or may not contain RGBA information, but it _must_ contain vertices, normals and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI or Mango format which is compatible with this feature.  FreeSurfer GIFTI data should also be compatible.
 
 ###DTI
 Papaya can render DTI data both as RGB and vector lines.
