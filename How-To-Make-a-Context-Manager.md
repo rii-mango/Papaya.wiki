@@ -57,15 +57,17 @@ ctxManager.prototype.actionPerformed = function(action) {
  * @param ctx
  */
 ctxManager.prototype.drawToViewer = function(ctx) {
-    var ctr;
-    var slice = papayaContainers[0].viewer.mainImage;
-    for (ctr = 0; ctr < this.loggedPoints.length; ctr += 1) {
-        if (slice.sliceDirection === papaya.viewer.ScreenSlice.DIRECTION_AXIAL) {
-            if (this.loggedPoints[ctr].z === slice.currentSlice) {
-                var screenCoor = papayaContainers[0].viewer.convertCoordinateToScreen(this.loggedPoints[ctr], slice);
-                ctx.fillStyle = "rgb(255, 0, 0)";
-                ctx.fillRect(screenCoor.x, screenCoor.y, 5, 5);
-            }
+    for (var ctr = 0; ctr < this.loggedPoints.length; ctr += 1) {
+        if (papayaContainers[0].viewer.intersectsMainSlice(this.loggedPoints[ctr])) {
+            var screenCoor = papayaContainers[0].viewer.convertCoordinateToScreen(this.loggedPoints[ctr]);
+            ctx.fillStyle = "rgb(255, 0, 0)";
+            ctx.fillRect(screenCoor.x, screenCoor.y, 5, 5);
+
+            // some more examples of converting coordinates
+            var originalCoord = papayaContainers[0].viewer.convertScreenToImageCoordinate(screenCoor.x, screenCoor.y);
+            var world = new papaya.core.Coordinate();
+            papayaContainers[0].viewer.getWorldCoordinateAtIndex(originalCoord.x, originalCoord.y, originalCoord.z, world);
+            console.log(originalCoord.toString() + " " + world.toString());
         }
     }
 };
