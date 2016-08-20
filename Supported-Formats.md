@@ -21,8 +21,11 @@ Compressed:
 
 ###[GIFTI](https://www.nitrc.org/projects/gifti/)
 * .surf.gii (ASCII, Base64, and GZIP-Base64)
-  * GIFTI data must contain vertices, normals and triangle indices
+  * GIFTI data must contain vertices and triangle indices
   * GIFTI data may optionally contain color data
+
+###[VTK](http://www.vtk.org/wp-content/uploads/2015/04/file-formats.pdf)
+* .vtk (ASCII and binary)
 
 ###[Mango Surface](http://rii.uthscsa.edu/mango/mango_surface_spec.html)
 * .surf (v1.4 & v1.5)
