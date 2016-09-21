@@ -65,3 +65,18 @@ papaya.Container.hideImage(index, imageIndex)
  */
 papaya.Container.showImage(index, imageIndex)
 ```
+
+```javascript
+/* Dynamically add a viewer.
+ * {String} id the HTML id of the element in which to add a Papaya container
+ * {Array} params array of parameters (optional)
+ * {Function} callback (optional)
+ */
+papaya.Container.addViewer(id, params, callback)
+```
+
+```javascript
+/* Starts Papaya.  Typically called in the window load() event, if for whatever reason a Papaya container is generated dynamically after the page loads, you should call this function.
+ */
+papaya.Container.startPapaya()
+```
