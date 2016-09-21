@@ -76,7 +76,9 @@ papaya.Container.addViewer(id, params, callback)
 ```
 
 ```javascript
-/* Starts Papaya.  Typically called in the window load() event, if for whatever reason a Papaya container is generated dynamically after the page loads, you should call this function.
+/* Starts Papaya.  Typically called in the window load() event, if for whatever 
+ * reason a Papaya container is generated dynamically after the page loads, you 
+ * should call this function.
  */
 papaya.Container.startPapaya()
 ```
