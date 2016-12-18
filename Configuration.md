@@ -39,12 +39,13 @@ params["images"] = [["data/series1image1", "data/series1image2"]];
 
 Image data can be loaded as a Base64 encoded string.  This may be especially useful when creating a build of Papaya that is to load locally.  In this case, use the parameter `encodedImages` and reference a string of the variable name that contains the encoded data.
 ```javascript
-params["encodedImages"] = ["myBaseImage"];
+params["encodedImages"] = ["myEncodedDataRef"];
 ```
 
-If you have a File reference to your data, you can load it using `files`.
+Images can also be referenced as files or raw data (ArrayBuffer).
 ```javascript
 params["files"] = [myFile];
+params["binaryImages"] = ["myBinaryDataRef"];
 ```
 
 ###Image Options
