@@ -1,4 +1,4 @@
-###How To Access Viewer Data
+### How To Access Viewer Data
 The root, globally named reference for all Papaya viewer instances is `papayaContainers`.  This array contains one item per viewer instance (as more than one Papaya viewer instance can be created on a page).  If you only have a single instance on a page, you can access it like so:
 
 ```javascript
@@ -22,7 +22,7 @@ console.log(dims.xDim + " " + dims.yDim + " " + dims.zDim);
 ```
 
 
-###API Methods
+### API Methods
 The following functions are added as a convenience for dynamically interacting with Papaya.
 
 ```javascript
