@@ -1,4 +1,4 @@
-###Context Manager
+### Context Manager
 A context manager can be used to add special features accessible via a location-based context menu.  (On mobile phone browsers, a tap-and-hold gesture will trigger the context menu for the crosshairs location.)
 
 To add a context manager, include the `contextManager` parameter:
