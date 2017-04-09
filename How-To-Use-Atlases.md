@@ -1,4 +1,4 @@
-###Building an Atlas into Papaya
+### Building an Atlas into Papaya
 
 The Papaya project comes with a Talairach/MNI brain atlas.  See the [releases](https://github.com/rii-mango/Papaya/tree/master/release) folder for pre-built versions of Papaya that include this atlas.  To create a custom build of Papaya which includes this atlas, specify the `atlas` parameter:
 ```shell
@@ -12,7 +12,7 @@ papaya-builder.sh -atlas myAtlas.xml
 
 In the example above, the myAtlas.xml file will specify the relative location of the atlas NIFTI file.  Both the XML and NIFTI file are needed to use the atlas in Papaya.
 
-###Atlas Usage
+### Atlas Usage
 The included atlas has both Talairach and MNI spaces available.  By default, the Talairach atlas will load.  To load in MNI space instead, specify the following parameter:
 ```javascript
 params["atlas"] = "MNI (Nearest Grey Matter)";
@@ -23,12 +23,12 @@ Typically, papaya-builder.sh will embed the URL location of the atlas image insi
 params["atlasURL"] = "atlas/myAtlas.nii.gz";
 ```
 
-###Atlas Notes
+### Atlas Notes
 * Only one &lt;images&gt; tag in an XML file will be recognized.
 * For probabilistic atlases, only the &lt;summaryimagefile&gt; tag is currently supported.
 * The following are considered delimiters in a label string . , / :
 
-###Atlas Spec Extensions
+### Atlas Spec Extensions
 Papaya supports a few minor extensions to the FSL Atlas Specification.
 
 * A maximum of 4 label parts can be displayed. If an atlas contains labels with more parts than this, use a &lt;display&gt; tag to specify which labels to use. For example, to specify that the first, second, fourth, and fifth parts are to be displayed:
