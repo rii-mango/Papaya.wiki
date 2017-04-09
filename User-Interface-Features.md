@@ -1,13 +1,13 @@
-###Orthogonal Viewer
+### Orthogonal Viewer
 
 The orthogonal slice viewer displays the axial, coronal, and sagittal plane intersecting the currently selected coordinate.   Above the viewer is the toolbar which may contain menus, image buttons and coordinate mode buttons.  Beneath the viewer is the coordinate and atlas label display area.  Other features may be turned on or off based on [configuration](https://github.com/rii-mango/Papaya/wiki/Configuration).
 
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/viewer.png)
 
-###Controlling the Viewer
+### Controlling the Viewer
 Some of these controls options depend on configuration and may or may not be available.  The default configuration of Papaya should include all of these controls.
 
-####Mouse Controls
+#### Mouse Controls
 * (Left-click and drag) Change current coordinate.
 * (Right-click and drag) Adjust brightness/contrast.
 * (Ctrl/Command)(Left-click and drag) Adjust brightness/contrast.
@@ -16,7 +16,7 @@ Some of these controls options depend on configuration and may or may not be ava
 * (&lt;) or (,) Decrement the timepoint.
 * (&gt;) or (.) Increment the timepoint.
 
-####Keyboard Controls
+#### Keyboard Controls
 * (Spacebar) Cycle the main slice view.
 * (Page Up) or (') Increment the axial slice.
 * (Page Down) or (/) Decrement the axial slice.
@@ -25,14 +25,14 @@ Some of these controls options depend on configuration and may or may not be ava
 * (g) and (v) Change main slice, regardless of slice direction.
 * (o) Navigate viewer to the image origin.
 
-####Button Controls
+#### Button Controls
 Depending on how the viewer is configured as well as the available space, on-screen button controls (e.g., move crosshairs, move within series, swap main view) may appear overlaid onto the main slice viewer or as a control bar beneath the viewer.
 
-###Drag-and-drop
+### Drag-and-drop
 Image files can be dragged from the local file system and dropped onto the viewer in the browser window to load them.
 
-###Menus
-####File Menu
+### Menus
+#### File Menu
 From this menu you can select files to display in the viewer.
 
 * _Add Image_. Opens a file dialog from which you can select an image to load.
@@ -42,7 +42,7 @@ From this menu you can select files to display in the viewer.
 * _Add DTI Vector Series_. Opens a file dialog from which you can select a DTI vector series.
 * _Close All_. Closes all loaded images in the viewer.
 
-####View Menu
+#### View Menu
 From this menu you can select view options.
 
 * _Orientation_ – Select whether orientation markers will be displayed.
@@ -51,7 +51,7 @@ From this menu you can select view options.
 * _Lower Crosshairs_ – Select whether to display crosshairs on lower slice views.
 * _Surface Planes_ – Select whether to display active slice planes on the surface view.
 
-####Settings Menu
+#### Settings Menu
 From this menu you can change and store various application options.
 
 * _Viewer Preferences_. Manage viewer preferences.
@@ -62,15 +62,15 @@ From this menu you can change and store various application options.
 * _Surface Preferences_. Manage surface viewer preferences.
     * _Background color_ – Select a background color for the surface viewer.
 
-####Help Menu
+#### Help Menu
 From this menu you can select help references.
 
 * _Show Keyboard Reference_. Shows a list of keyboard commands.
 * _Show Mouse Reference_. Shows a list of mouse commands.
 * _Show License_. Shows End-User License Agreement.
 
-###Toolbar
-####Image Stack
+### Toolbar
+#### Image Stack
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_image_stack2.png) Each image loaded into the viewer is represented by an icon. Clicking an image stack icon will select that image as well as open a menu with more options. The coordinate display area shows the voxel values of the currently selected image.
 
 Depending on the type of image which is loaded, different options may appear.  Below are three examples: a base image (left), a typical overlay (center) and a DTI image (right).
@@ -92,14 +92,14 @@ Depending on the type of image which is loaded, different options may appear.  B
 * _Modulation_. Adjust the modulation amount.
 * _Rotation_. Rotate the the image about the X, Y, or Z axis.
 
-###Rotation
+### Rotation
 The base image can be rotated about the X, Y, or Z axis.  The point of rotation can be selected as either the center of image space, the image origin, or at the current location of the crosshairs.
 
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/rotation.png)
 
 
-####Coordinate Type Selection
+#### Coordinate Type Selection
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_index_space.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_world_space.png) Select between world space or index space. To align images of different dimensions, based on millimeter distances from an origin, select world space.
 
-####Expand/Collapse Nested Viewer
+#### Expand/Collapse Nested Viewer
 ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_expand.png) ![](https://github.com/rii-mango/Papaya/blob/master/docs/images/papaya_collapse.png) Controls to expand or collapse nested viewers. When expanded, a nested viewer will occupy the entire page.
