@@ -154,6 +154,7 @@ params["kioskMode"] = true;
 * `fullScreen`: This is a shortcut for fullScreenPadding=false, kioskMode=true, showControlBar=false, and setting the page background to black.
 * `fullScreenPadding`: If true, the viewer is padded with whitespace (default to true).
 * `kioskMode`: If true, the toolbar will be hidden and stored view preferences will be ignored.
+* `noNewFiles`: If true (defaults false), Add (image) options will be hidden in "File" dropdown
 * `mainView`: The initial slice direction of the main view. Options: axial, coronal, sagittal, surface (default axial).
 * `orthogonal`: If false (defaults true), a single slice direction will be displayed (see mainView).
 * `orthogonalTall`: If true, orthogonal slices will be arranged in a portrait orientation.
