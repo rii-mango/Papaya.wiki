@@ -58,6 +58,7 @@ params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 ```
 
 * `alpha`: The overlay image alpha level (0 to 1).
+* `icon`: Image url to use as the toolbar icon (rescaled to 18x18).
 * `interpolation`: If true, image will have a smooth display (default true).
 * `labels`: For a series, an array of labels to be displayed in the viewer title.
 * `lut`: The color table name (built-in or custom).
