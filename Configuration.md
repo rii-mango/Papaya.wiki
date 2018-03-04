@@ -93,6 +93,9 @@ Surface data is drawn in grayscale unless the file contains color data.  You can
 params["mySurface.surf.gii"] = {color: [1, 0, 0], alpha: 0.5};  // red translucent surface
 ```
 
+Other Options:
+* `icon`: Image url to use as the toolbar icon (rescaled to 18x18).
+
 The surface data may or may not contain RGBA information, but it _must_ contain vertices and triangle indices.  The [Mango](http://rii.uthscsa.edu/mango/) surface viewer can export data in GIFTI or Mango format which is compatible with this feature.  FreeSurfer GIFTI and FSL VTK data should also be compatible.
 
 ### DTI
