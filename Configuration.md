@@ -47,8 +47,8 @@ Images can also be referenced as files or raw data (ArrayBuffer).
 ```javascript
 params["files"] = [myFile];
 
-var myBinaryDataRef = someBinaryData;
-params["binaryImages"] = ["myBinaryDataRef"];
+params["binaryImages"] = [myArrayBuffer]; // single file
+params["binaryImages"] = [[mySeriesAb1, mySeriesAb2, mySeriesAb3]];  // a DICOM series
 ```
 
 ### Image Options
