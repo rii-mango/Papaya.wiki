@@ -137,6 +137,7 @@ var params = [];
 params["showOrientation"] = true;
 ```
 * `coordinate`: The initial coordinate to navigate the viewer to (e.g., [0, 0, 0]). Type of coordinate depends on worldSpace.
+* `ignoreNiftiTransforms`: Some NIFTI images can only be displayed in "world space".  To force it to display without use of the NIFTI world space transform, set this to true.
 * `radiological`: If true, automatically use radiological display mode.
 * `showOrientation`: If true, automatically turn on orientation markers.
 * `showRuler`: If true, the ruler will automatically be displayed.
