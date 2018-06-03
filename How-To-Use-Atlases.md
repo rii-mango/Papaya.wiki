@@ -1,4 +1,4 @@
-### Building an Atlas into Papaya
+## Building an Atlas into Papaya
 
 The Papaya project comes with a Talairach/MNI brain atlas.  See the [releases](https://github.com/rii-mango/Papaya/tree/master/release) folder for pre-built versions of Papaya that include this atlas.  To create a custom build of Papaya which includes this atlas, specify the `atlas` parameter:
 ```shell
@@ -42,4 +42,23 @@ Papaya supports a few minor extensions to the FSL Atlas Specification.
 If an atlas has a `transformedname` tag, you can load it by default using the parameter:
 ```javascript
 params["atlas"] = "myTransformedAtlasName";
+```
+
+## How to Make a Custom Atlas
+You can create a custom atlas that doesn't rely on external image or JSON data.  To do so, implement `getLabelAtCoordinate`.  It is passed six arguments: X, Y, Z of the world space coordinate and the X, Y, Z of the image index.
+
+Instantiate the object and assign it to the global variable `papaya.Container.atlas`.
+
+```javascript
+var myCustomAtlas = function() { };
+
+myCustomAtlas.prototype.getLabelAtCoordinate = function (xWorld, yWorld, zWorld, xIndex, yIndex, zIndex) {
+    if (xWorld < 0) {
+        return ["Left"]
+    } else {
+        return ["Right"]
+    }
+};
+
+papaya.Container.atlas = new myCustomAtlas();
 ```
