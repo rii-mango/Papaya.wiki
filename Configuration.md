@@ -183,6 +183,7 @@ These options are referenced globally and do not belong in the parameters block.
 papaya.Container.syncViewers = true;
 ```
 
+* `papaya.Container.atlasWorldSpace`: If false, an atlas will be image indices instead of world space coordinates (defaults to true).
 * `papaya.Container.syncViewers`: If true, sync current coordinate in all viewers based on image indices.
 * `papaya.Container.syncViewersWorld`: If true, sync current coordinate in all viewers based on world space location.
 * `papaya.Container.ignorePatterns`: Add regex patterns to this array that will be ignored when reading DICOM folders (default is to ignore dot files `/^[.]/`).
