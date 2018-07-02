@@ -188,3 +188,4 @@ papaya.Container.syncViewers = true;
 * `papaya.Container.syncViewers`: If true, sync current coordinate in all viewers based on image indices.
 * `papaya.Container.syncViewersWorld`: If true, sync current coordinate in all viewers based on world space location.
 * `papaya.Container.ignorePatterns`: Add regex patterns to this array that will be ignored when reading DICOM folders (default is to ignore dot files `/^[.]/`).
+* `daikon.Series.useExplicitOrdering`: True to ignore metadata-based ordering of DICOM images.
