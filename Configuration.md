@@ -155,7 +155,7 @@ var params = [];
 params["kioskMode"] = true;
 ```
 
-* `allowScroll`: If false (defaults true), scrolling behavior will be disabled.
+* `allowScroll`: If false (defaults true), changing the current slice with scroll will be disabled.
 * `combineParametric`: If true, parametric overlays will be combined into a single button/menu.
 * `expandable`: If true, an expand/collapse button will appear in the toolbar for nested viewers.
 * `fullScreen`: This is a shortcut for fullScreenPadding=false, kioskMode=true, showControlBar=false, and setting the page background to black.
