@@ -48,6 +48,9 @@ papaya.Container.removeImage(index, imageIndex)
  * {Object} imageParams an associative array specifying image parameters (optional)
  */
 papaya.Container.addImage(index, imageRef[, imageParams])
+
+/* Example */
+papaya.Container.addImage(index, "data/myImage.nii.gz", {{"myImage.nii.gz" : { <some params> }}})
 ```
 
 ```javascript
