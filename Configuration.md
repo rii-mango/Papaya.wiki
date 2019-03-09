@@ -61,6 +61,7 @@ params["myOverlayImage.nii.gz"] = {"min": 4, "max": 8, "lut": "Red Overlay"};
 * `icon`: Image url to use as the toolbar icon (rescaled to 18x18).
 * `interpolation`: If true, image will have a smooth display (default true).
 * `labels`: For a series, an array of labels to be displayed in the viewer title.
+* `loadingComplete`: Callback when image has loaded.
 * `lut`: The color table name (built-in or custom).
 * `negative_lut`: The color table name (built-in or custom) used by the negative side of the parametric pair.
 * `max`: The display range maximum.
